@@ -61,9 +61,9 @@ Now sub = "l33tb" is a substring of s, so we return true.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 40.8 MB  
-**Submitted:** 2026-12-09T12:44:16.443Z  
+**Runtime:** 116 ms (beats 52.38%)  
+**Memory:** 46.5 MB (beats 54.76%)  
+**Submitted:** 2026-12-09T12:44:24.075Z  
 
 ```java
 
