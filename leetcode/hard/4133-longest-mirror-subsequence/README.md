@@ -63,9 +63,9 @@ There is no mirror subsequence of length 2 or 3, so the answer is 1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-10T14:40:15.047Z  
+**Runtime:** 487 ms (beats 39.26%)  
+**Memory:** 260 MB (beats 32.71%)  
+**Submitted:** 2026-12-10T14:41:14.747Z  
 
 ```java
 class Solution {
