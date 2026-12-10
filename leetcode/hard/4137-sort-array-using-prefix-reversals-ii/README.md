@@ -69,9 +69,9 @@ It is impossible to sort the array using the given prefix lengths, so the answer
 ## Solution
 
 **Language:** Java  
-**Runtime:** 181 ms (beats 40.98%)  
-**Memory:** 48.3 MB (beats 97.39%)  
-**Submitted:** 2026-12-06T19:52:15.104Z  
+**Runtime:** 233 ms (beats 29.13%)  
+**Memory:** 47.4 MB (beats 98.04%)  
+**Submitted:** 2026-12-10T14:38:18.355Z  
 
 ```java
 import java.util.*;
